@@ -1,0 +1,10 @@
+Title: density of the upper atmosphere from analysis of satellite orbits ..
+further results .
+Authors: king-hele, d.g.
+.B
+nature, v184, 1267-1270, 1959 . r.a.e. rep. gw. 25. appendix y .
+Abstract: density of the upper atmosphere from analysis of satellite orbits ..
+further results .
+the method previously described has been refined by taking into account
+atmospheric rotation . further results are given from satellites of
+latitude and season and day-to-night changes are reported .

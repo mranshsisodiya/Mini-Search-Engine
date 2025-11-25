@@ -1,0 +1,8 @@
+Title: the boundary layer in simple shear flow past a flat plate .
+Authors: m. b. glauert
+.B
+department of mathematics, university of manchester, manchester,
+england
+Abstract: the boundary layer in simple shear flow past a flat plate .
+the boundary-layer equations are presented for steady
+incompressible flow with no pressure gradient .

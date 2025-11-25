@@ -1,0 +1,9 @@
+Title: accelerating convergence of iteration processes .
+Authors: wegstein,j.h.
+.B
+comm. of assoc. for computing mach. 1958.
+Abstract: accelerating convergence of iteration processes .
+  a technique is discussed which, when applied to an iterative procedure
+for the solution of an equation, accelerates the rate of convergence if
+the iteration converges and induces convergence if the iteration
+diverges .  an illustrative example is given .
